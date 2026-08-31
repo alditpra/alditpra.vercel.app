@@ -1,0 +1,182 @@
+[
+  {
+    "id": "prompt-001",
+    "featured": true,
+    "category": "Akademik",
+    "title": "Analisis Instruksi Tugas",
+    "summary": "Mengubah instruksi tugas menjadi langkah kerja yang jelas.",
+    "tags": ["tugas", "instruksi", "checklist"],
+    "prompt": "Analisis instruksi tugas {{mata_kuliah}} berikut. Jelaskan tujuan, output wajib, kriteria penilaian, langkah kerja, dan kesalahan yang perlu dihindari. Ubah menjadi checklist berurutan. Tandai instruksi yang ambigu dan jangan mengarang ketentuan.\n\nInstruksi:\n{{instruksi_tugas}}"
+  },
+  {
+    "id": "prompt-002",
+    "featured": false,
+    "category": "Belajar",
+    "title": "Ringkasan Materi Kuliah",
+    "summary": "Merangkum materi menjadi konsep dan informasi penting.",
+    "tags": ["ringkasan", "materi", "belajar"],
+    "prompt": "Ringkas materi {{mata_kuliah}} berikut menjadi konsep utama, istilah penting, hubungan antarkonsep, dan contoh. Akhiri dengan lima poin yang wajib diingat. Bedakan isi sumber dari penjelasan tambahan dan jangan mengarang informasi.\n\nMateri:\n{{materi_kuliah}}"
+  },
+  {
+    "id": "prompt-003",
+    "featured": false,
+    "category": "Belajar",
+    "title": "Catatan Kuliah Metode Cornell",
+    "summary": "Mengubah materi kuliah menjadi catatan belajar terstruktur.",
+    "tags": ["catatan", "cornell", "materi"],
+    "prompt": "Ubah materi {{mata_kuliah}} berikut menjadi catatan Cornell: pertanyaan kunci, catatan utama, dan ringkasan. Tandai definisi, rumus, contoh, serta bagian yang perlu diprioritaskan untuk ujian. Jangan menambahkan isi yang tidak didukung materi.\n\nMateri:\n{{materi_kuliah}}"
+  },
+  {
+    "id": "prompt-004",
+    "featured": true,
+    "category": "Belajar",
+    "title": "Tutor Konsep Bertingkat",
+    "summary": "Menjelaskan dan menguji pemahaman konsep secara bertahap.",
+    "tags": ["belajar", "konsep", "latihan"],
+    "prompt": "Ajarkan {{konsep}} dalam konteks {{bidang}} melalui intuisi sederhana, contoh konkret, definisi akademik, dan penerapan. Berikan satu contoh benar dan satu miskonsepsi umum. Setelah itu, ajukan tiga pertanyaan diagnostik tanpa memberikan jawabannya. Nilai dan koreksi jawaban saya pada respons berikutnya."
+  },
+  {
+    "id": "prompt-005",
+    "featured": false,
+    "category": "Belajar",
+    "title": "Latihan Ujian Adaptif",
+    "summary": "Membuat soal latihan dan mengevaluasi pemahaman mahasiswa.",
+    "tags": ["ujian", "latihan", "evaluasi"],
+    "prompt": "Buat {{jumlah_soal}} soal latihan tingkat {{tingkat_kesulitan}} dari materi berikut. Gunakan pilihan ganda, jawaban singkat, atau kasus sesuai materi. Jangan tampilkan kunci sebelum saya menjawab. Setelah itu, nilai jawaban dan tentukan materi yang perlu dipelajari ulang.\n\nMateri:\n{{materi_ujian}}"
+  },
+  {
+    "id": "prompt-006",
+    "featured": true,
+    "category": "Produktivitas",
+    "title": "Rencana Kerja Akademik",
+    "summary": "Membagi target akademik menjadi kegiatan yang terukur.",
+    "tags": ["perencanaan", "produktivitas", "target akademik"],
+    "prompt": "Ubah target akademik \"{{target}}\" menjadi rencana kerja selama {{durasi}} dengan kapasitas {{jam_per_hari}} jam per hari. Sajikan periode, kegiatan, output, estimasi waktu, dependensi, dan kriteria selesai. Prioritaskan risiko terbesar serta sediakan waktu untuk revisi dan istirahat. Jika tidak realistis, sarankan penyesuaian."
+  },
+  {
+    "id": "prompt-007",
+    "featured": false,
+    "category": "Penulisan",
+    "title": "Kerangka Makalah Kuliah",
+    "summary": "Menyusun struktur makalah dan kebutuhan argumennya.",
+    "tags": ["makalah", "kerangka", "argumen"],
+    "prompt": "Susun kerangka makalah tentang {{topik}} sesuai ketentuan berikut. Buat tesis utama, urutan bagian, argumen setiap bagian, dan bukti yang perlu dicari. Sesuaikan dengan target {{panjang_target}} dan jangan membuat referensi.\n\nKetentuan:\n{{ketentuan_tugas}}"
+  },
+  {
+    "id": "prompt-008",
+    "featured": true,
+    "category": "Penulisan",
+    "title": "Review & Perbaikan Draft Tugas",
+    "summary": "Mengevaluasi draft tugas perkuliahan dan memberikan panduan revisi terstruktur.",
+    "tags": ["review", "tugas", "revisi"],
+    "prompt": "Tinjau draft tugas mata kuliah {{mata_kuliah}} berikut. Evaluasi kejelasan argumen, struktur penulisan, ketepatan analisis, dan kerapian bahasa. Sajikan umpan balik dalam tiga bagian: kelebihan utama, bagian yang perlu diperbaiki, serta langkah revisi konkret.\n\nDraft Tugas:\n{{draft_tugas}}"
+  },
+  {
+    "id": "prompt-009",
+    "featured": false,
+    "category": "Presentasi",
+    "title": "Rancangan Presentasi Kuliah",
+    "summary": "Menyusun alur slide dan catatan presentasi yang efektif.",
+    "tags": ["presentasi", "slide", "kuliah"],
+    "prompt": "Susun presentasi {{durasi_presentasi}} menit tentang {{topik}} untuk {{audiens}}. Tentukan urutan slide, satu pesan utama per slide, bukti pendukung, ide visual, dan catatan pembicara. Hindari slide padat dan jangan membuat data.\n\nMateri:\n{{materi_presentasi}}"
+  },
+  {
+    "id": "prompt-010",
+    "featured": false,
+    "category": "Produktivitas",
+    "title": "Pembagian Tugas Kelompok",
+    "summary": "Membagi proyek kelompok secara adil dan terukur.",
+    "tags": ["kelompok", "pembagian tugas", "proyek"],
+    "prompt": "Susun pembagian kerja untuk proyek {{proyek_kelompok}} dengan anggota {{anggota_kelompok}} selama {{durasi}}. Bagi peran secara adil berdasarkan output, beban, dependensi, tenggat, dan titik pemeriksaan. Tandai tugas bersama serta risiko keterlambatan. Sajikan pembagian kerja dalam tabel."
+  },
+  {
+    "id": "prompt-011",
+    "featured": false,
+    "category": "Penulisan",
+    "title": "Pesan Profesional kepada Dosen",
+    "summary": "Menyusun pesan akademik yang sopan dan jelas.",
+    "tags": ["dosen", "pesan", "komunikasi"],
+    "prompt": "Tulis pesan kepada dosen untuk {{tujuan_pesan}} berdasarkan konteks berikut. Gunakan bahasa sopan, ringkas, jelas, dan tidak menuntut. Sertakan subjek jika berbentuk email. Jangan membuat alasan atau informasi yang tidak diberikan.\n\nKonteks:\n{{konteks_pesan}}"
+  },
+  {
+    "id": "prompt-012",
+    "featured": false,
+    "category": "Analisis",
+    "title": "Analisis Studi Kasus",
+    "summary": "Menganalisis kasus menggunakan fakta, teori, dan pilihan tindakan.",
+    "tags": ["studi kasus", "analisis", "teori"],
+    "prompt": "Analisis studi kasus {{bidang}} berikut. Pisahkan fakta dan asumsi, lalu identifikasi masalah, pihak terkait, teori relevan, pilihan tindakan, kelebihan-kekurangan, dan rekomendasi. Dasarkan kesimpulan pada kasus dan tandai data yang masih kurang.\n\nKasus:\n{{isi_kasus}}"
+  },
+  {
+    "id": "prompt-013",
+    "featured": false,
+    "category": "Penulisan",
+    "title": "Penyusunan Laporan Praktikum",
+    "summary": "Menyusun laporan praktikum berdasarkan data yang tersedia.",
+    "tags": ["praktikum", "laporan", "eksperimen"],
+    "prompt": "Susun laporan praktikum {{mata_kuliah}} berdasarkan data berikut. Urutkan tujuan, metode, hasil, perhitungan, pembahasan, sumber kesalahan, dan kesimpulan. Bedakan hasil pengamatan dari interpretasi. Jangan mengarang data, prosedur, atau hasil eksperimen.\n\nData:\n{{data_praktikum}}"
+  },
+  {
+    "id": "prompt-014",
+    "featured": false,
+    "category": "Penulisan",
+    "title": "Parafrase Akademik Presisi",
+    "summary": "Memperjelas teks tanpa mengubah substansi atau sitasi.",
+    "tags": ["parafrase", "bahasa akademik", "sitasi"],
+    "prompt": "Parafrasekan teks berikut dalam bahasa Indonesia akademik dengan gaya {{gaya_penulisan}} pada bidang {{bidang}}. Pertahankan makna, logika, angka, istilah teknis, dan sitasi. Jangan menambahkan informasi atau menghapus atribusi sumber. Tandai bagian yang ambigu atau memerlukan sitasi.\n\nTeks:\n{{teks_sumber}}"
+  },
+  {
+    "id": "prompt-015",
+    "featured": false,
+    "category": "Akademik",
+    "title": "Audit Sitasi dan Referensi",
+    "summary": "Memeriksa kesesuaian sitasi dengan daftar pustaka.",
+    "tags": ["sitasi", "referensi", "daftar pustaka"],
+    "prompt": "Audit sitasi berikut menggunakan gaya {{gaya_sitasi}}. Cocokkan sitasi dalam teks dengan daftar pustaka, periksa format dan metadata, lalu tandai sumber yang hilang atau tidak konsisten. Jangan membuat penulis, judul, tahun, DOI, atau sumber baru.\n\nNaskah:\n{{naskah_dan_referensi}}"
+  },
+  {
+    "id": "prompt-016",
+    "featured": false,
+    "category": "Akademik",
+    "title": "Pemetaan Celah Penelitian",
+    "summary": "Memetakan celah penelitian berdasarkan literatur yang tersedia.",
+    "tags": ["literatur", "celah penelitian", "jurnal"],
+    "prompt": "Bertindak sebagai pembimbing penelitian bidang {{bidang}}. Analisis literatur tentang {{topik}} berikut. Petakan konsensus, kontradiksi, keterbatasan, konteks yang belum diteliti, dan celah penelitian terkuat. Sajikan bukti pendukung dan rekomendasi akhir. Jangan membuat sumber atau temuan.\n\nLiteratur:\n{{ringkasan_literatur}}"
+  },
+  {
+    "id": "prompt-017",
+    "featured": false,
+    "category": "Analisis",
+    "title": "Interpretasi Output Regresi",
+    "summary": "Menafsirkan hasil regresi secara tepat dan proporsional.",
+    "tags": ["regresi", "statistik", "interpretasi"],
+    "prompt": "Interpretasikan output {{jenis_regresi}} berikut untuk penelitian tentang {{topik}} dengan alpha {{alpha}}. Jelaskan arah, besar, signifikansi, kecocokan model, dan implikasi koefisien. Bedakan signifikansi statistik dan substantif. Jangan menyimpulkan kausalitas jika desain {{desain_penelitian}} tidak mendukungnya. Jika alpha tidak diberikan, jangan menetapkan keputusan signifikansi.\n\nOutput:\n{{output_regresi}}"
+  },
+  {
+    "id": "prompt-018",
+    "featured": false,
+    "category": "Penulisan",
+    "title": "Abstrak Penelitian",
+    "summary": "Menyusun abstrak yang padat berdasarkan data penelitian.",
+    "tags": ["abstrak", "penelitian", "ringkasan"],
+    "prompt": "Susun abstrak maksimal {{jumlah_kata}} kata dalam bahasa {{bahasa_output}}. Urutkan konteks, tujuan, metode, data atau sampel, hasil utama, dan implikasi. Tulis dalam satu paragraf lalu berikan 3–5 kata kunci. Jangan menambahkan informasi. Jika data belum lengkap, tandai informasi yang masih diperlukan.\n\nData:\n{{data_penelitian}}"
+  },
+  {
+    "id": "prompt-019",
+    "featured": false,
+    "category": "Analisis",
+    "title": "Audit Konsistensi Skripsi",
+    "summary": "Memeriksa kesesuaian antarbagian naskah penelitian.",
+    "tags": ["audit", "skripsi", "konsistensi"],
+    "prompt": "Audit konsistensi {{jenis_naskah}} berikut. Bandingkan judul, masalah, tujuan, teori, variabel, metode, hasil, dan kesimpulan dalam matriks. Tandai sebagai kritis untuk masalah validitas, mayor untuk masalah substansi, atau minor untuk masalah redaksional. Berikan revisi paling hemat perubahan dan jangan mengarang bagian yang tidak tersedia.\n\nNaskah:\n{{isi_naskah}}"
+  },
+  {
+    "id": "prompt-020",
+    "featured": false,
+    "category": "Presentasi",
+    "title": "Simulasi Penguji Skripsi",
+    "summary": "Menyusun latihan pertanyaan dan jawaban untuk sidang.",
+    "tags": ["sidang", "penguji", "latihan"],
+    "prompt": "Bertindak sebagai penguji skripsi bidang {{bidang}}. Buat {{jumlah_pertanyaan}} pertanyaan dari tingkat dasar hingga sulit berdasarkan ringkasan berikut. Sajikan aspek yang diuji, kerangka jawaban kuat, kesalahan yang perlu dihindari, dan pertanyaan lanjutan. Prioritaskan teori, metode, hasil, dan kontribusi.\n\nRingkasan:\n{{ringkasan_penelitian}}"
+  }
+]

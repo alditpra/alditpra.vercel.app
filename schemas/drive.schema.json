@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/drive.schema.json",
+  "title": "Orbit Akademik Drive",
+  "type": "object",
+  "required": ["rootId", "rootName", "rootUrl", "items"],
+  "properties": {
+    "rootId": { "type": "string", "minLength": 1 },
+    "rootName": { "type": "string", "minLength": 1 },
+    "rootUrl": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "parentId", "name", "kind", "url"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "parentId": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "kind": { "enum": ["folder", "file"] },
+          "mimeType": { "type": "string" },
+          "size": { "type": "integer", "minimum": 0 },
+          "url": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

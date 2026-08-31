@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/contexts.schema.json",
+  "title": "Orbit Akademik AI Context Catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "featured", "type", "category", "title", "summary", "tags", "lang", "context"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^context-[a-zA-Z0-9-]+$" },
+      "featured": { "type": "boolean" },
+      "type": {
+        "type": "string",
+        "enum": ["Persona", "Workflow", "Guardrail", "Instruction"]
+      },
+      "category": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "summary": { "type": "string", "minLength": 1 },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "lang": { "type": "string", "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$" },
+      "context": { "type": "string", "minLength": 1 }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Alditpra, S.Kom., M.Kom.",
+  "role": "Bachelor of Informatics Engineering · Master of Information Systems",
+  "description": "Website pribadi Alditpra, S.Kom., M.Kom. untuk materi kuliah, prompt, dan solusi digital.",
+  "socialImage": "og-image.png",
+  "hero": {
+    "title": "Yet Another",
+    "accent": "Lecturer Website",
+    "lead": "Kali ini punya materi kuliah, prompt, dan catatan digital — bukan sekadar blog."
+  },
+  "contacts": [
+    {
+      "id": "email",
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:alditpra@gmail.com",
+      "external": false,
+      "enabled": true
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "icon": "whatsapp",
+      "url": "https://wa.me/?text=Halo%2C%20saya%20ingin%20berdiskusi%20tentang%20solusi%20teknologi.",
+      "external": true,
+      "enabled": false
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/",
+      "external": true,
+      "enabled": false
+    }
+  ],
+  "expertise": [
+    {
+      "label": "Solution Architecture",
+      "accessibleLabel": "Solution Architecture",
+      "lang": "en"
+    },
+    {
+      "label": "Web · Android · Desktop",
+      "accessibleLabel": "Cross-Platform Apps",
+      "lang": "en"
+    },
+    {
+      "label": "Process Automation",
+      "accessibleLabel": "Process Automation",
+      "lang": "en"
+    },
+    {
+      "label": "AI Integration",
+      "accessibleLabel": "AI Integration",
+      "lang": "en"
+    },
+    {
+      "label": "Data & Analytics",
+      "accessibleLabel": "Data and Analytics",
+      "lang": "en"
+    },
+    {
+      "label": "Linux DevOps",
+      "accessibleLabel": "Linux DevOps",
+      "lang": "en"
+    }
+  ],
+  "footerDescription": "Materi kuliah, prompt kerja, dan referensi pilihan."
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Model Podium",
+  "kicker": "03 / Pilihan model AI",
+  "updated": "1 Agustus 2026",
+  "intro": "Tiga model yang paling sering saya pilih berada di podium; pilihan lain tetap masuk rotasi sebagai penonton.",
+  "instruction": "Arahkan pointer, gunakan Tab, klik, atau ketuk ikon untuk melihat catatan singkat.",
+  "models": [
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "provider": "OpenAI",
+      "icon": "openai",
+      "accent": "#c8ff5a",
+      "placement": "podium",
+      "rank": 1,
+      "tags": ["Reasoning", "Coding", "Generalist"],
+      "summary": "Serbaguna untuk penalaran, pemrograman, dan pekerjaan berbasis pengetahuan. Cocok sebagai pilihan awal saat satu keluarga model perlu menangani beragam tugas.",
+      "sourceLabel": "OpenAI models",
+      "sourceUrl": "https://developers.openai.com/api/docs/guides/latest-model"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "provider": "Anthropic",
+      "icon": "claude",
+      "accent": "#ff9b82",
+      "placement": "podium",
+      "rank": 2,
+      "tags": ["Agents", "Writing", "Long context"],
+      "summary": "Kuat untuk agen pemrograman, penulisan, dan alur kerja panjang. Menarik ketika konsistensi lintas banyak langkah lebih penting daripada respons singkat.",
+      "sourceLabel": "Anthropic Claude",
+      "sourceUrl": "https://claude.com/product/overview"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "provider": "Google",
+      "icon": "gemini",
+      "accent": "#b69cff",
+      "placement": "field",
+      "rank": null,
+      "tags": ["Multimodal", "Long context", "Google"],
+      "summary": "Menonjol untuk konteks panjang dan pekerjaan multimodal. Relevan ketika dokumen, gambar, audio, video, dan layanan Google bertemu dalam satu alur.",
+      "sourceLabel": "Gemini models",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "provider": "xAI",
+      "icon": "grok",
+      "accent": "#f4f1e8",
+      "placement": "podium",
+      "rank": 3,
+      "tags": ["Fast response", "Coding", "Agentic"],
+      "summary": "Berorientasi pada respons cepat, pemrograman, dan alur kerja agen. Tetap uji dengan data dan alat nyata karena hasil dapat berubah menurut pola penggunaan.",
+      "sourceLabel": "xAI models",
+      "sourceUrl": "https://docs.x.ai/developers/models"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "provider": "DeepSeek",
+      "icon": "deepseek",
+      "accent": "#6b9cff",
+      "placement": "field",
+      "rank": null,
+      "tags": ["Value", "Coding", "Long context"],
+      "summary": "Menarik untuk pemrograman dan penalaran dengan fokus efisiensi biaya. Evaluasi stabilitas API, privasi, serta kualitas nyata sebelum dipakai untuk alur kritis.",
+      "sourceLabel": "DeepSeek models",
+      "sourceUrl": "https://api-docs.deepseek.com/api/list-models/"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "provider": "Moonshot AI",
+      "icon": "kimi",
+      "accent": "#5ce7f2",
+      "placement": "field",
+      "rank": null,
+      "tags": ["Research", "Long context", "Documents"],
+      "summary": "Alternatif menarik untuk riset, dokumen panjang, dan eksplorasi ide dengan konteks yang luas.",
+      "sourceLabel": "Kimi",
+      "sourceUrl": "https://www.kimi.com/"
+    }
+  ]
+}

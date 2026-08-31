@@ -1,0 +1,60 @@
+{
+  "rootId": "drive-root",
+  "rootName": "Google Drive",
+  "rootUrl": "https://drive.google.com/drive/folders/drive-root",
+  "items": [
+    {
+      "id": "folder-bahan-ajar",
+      "parentId": "drive-root",
+      "name": "Bahan Ajar",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/folder-bahan-ajar"
+    },
+    {
+      "id": "folder-riset",
+      "parentId": "drive-root",
+      "name": "Publikasi & Riset",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/folder-riset"
+    },
+    {
+      "id": "folder-template",
+      "parentId": "drive-root",
+      "name": "Template Akademik",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/folder-template"
+    },
+    {
+      "id": "file-panduan",
+      "parentId": "drive-root",
+      "name": "Panduan Akademik.pdf",
+      "kind": "file",
+      "mimeType": "application/pdf",
+      "size": 2516582,
+      "url": "https://drive.google.com/file/d/file-panduan/view"
+    },
+    {
+      "id": "folder-modul",
+      "parentId": "folder-bahan-ajar",
+      "name": "Modul",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/folder-modul"
+    },
+    {
+      "id": "folder-presentasi",
+      "parentId": "folder-bahan-ajar",
+      "name": "Presentasi",
+      "kind": "folder",
+      "url": "https://drive.google.com/drive/folders/folder-presentasi"
+    },
+    {
+      "id": "file-literasi-digital",
+      "parentId": "folder-modul",
+      "name": "Literasi Digital.pdf",
+      "kind": "file",
+      "mimeType": "application/pdf",
+      "size": 3460301,
+      "url": "https://drive.google.com/file/d/file-literasi-digital/view"
+    }
+  ]
+}

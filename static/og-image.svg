@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Alditpra, S.Kom., M.Kom. — Bisnis Digital dan Solusi Teknologi</title>
+  <desc id="desc">Kartu sosial gelap dengan motif orbit berwarna lime.</desc>
+  <defs>
+    <radialGradient id="glow" cx="75%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#c8ff5a" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#080a11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c8ff5a"/>
+      <stop offset="1" stop-color="#4bdae6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#080a11"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="none" stroke="#f4f1e8" stroke-opacity=".13">
+    <circle cx="930" cy="315" r="224"/>
+    <circle cx="930" cy="315" r="156" stroke-dasharray="9 13"/>
+    <ellipse cx="930" cy="315" rx="250" ry="88" transform="rotate(-24 930 315)"/>
+  </g>
+  <circle cx="930" cy="315" r="62" fill="#131827" stroke="url(#line)" stroke-width="3"/>
+  <circle cx="1094" cy="161" r="12" fill="#c8ff5a"/>
+  <circle cx="737" cy="438" r="8" fill="#4bdae6"/>
+  <path d="M78 90h144" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+  <text x="78" y="165" fill="#9ca6b7" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="5">PORTFOLIO &amp; REPOSITORY</text>
+  <text x="72" y="290" fill="#f4f1e8" font-family="Arial, sans-serif" font-size="64" font-weight="800">Alditpra, S.Kom., M.Kom.</text>
+  <text x="78" y="370" fill="#c8ff5a" font-family="Arial, sans-serif" font-size="38" font-weight="700">Bisnis Digital &amp; Solusi Teknologi</text>
+  <text x="78" y="466" fill="#9ca6b7" font-family="Arial, sans-serif" font-size="27">Materi kuliah · AI Context · Prompt Lab</text>
+  <text x="78" y="552" fill="#697386" font-family="monospace" font-size="18" letter-spacing="2">SOLUSI MASALAH SECARA EFISIEN.</text>
+</svg>

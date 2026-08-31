@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/navigation.schema.json",
+  "title": "Orbit Akademik Navigation",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "target",
+      "desktopLabel",
+      "mobileLabel",
+      "icon",
+      "desktop",
+      "mobile",
+      "order"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "target": {
+        "type": "string",
+        "pattern": "^/(?:[a-z0-9-]+/)*(?:#[a-z0-9-]+)?$"
+      },
+      "desktopLabel": { "type": "string", "minLength": 1 },
+      "mobileLabel": { "type": "string", "minLength": 1 },
+      "icon": {
+        "type": "string",
+        "enum": ["home", "context", "prompt", "model", "bookmark", "drive"]
+      },
+      "desktop": { "type": "boolean" },
+      "mobile": { "type": "boolean" },
+      "mobileOrder": { "type": "integer", "minimum": 1 },
+      "order": { "type": "integer", "minimum": 1 }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": { "mobile": { "const": true } },
+          "required": ["mobile"]
+        },
+        "then": { "required": ["mobileOrder"] }
+      }
+    ],
+    "additionalProperties": false
+  }
+}

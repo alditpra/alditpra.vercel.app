@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/profile.schema.json",
+  "title": "Orbit Akademik Profile",
+  "type": "object",
+  "required": [
+    "name",
+    "role",
+    "description",
+    "socialImage",
+    "hero",
+    "contacts",
+    "expertise",
+    "footerDescription"
+  ],
+  "properties": {
+    "name": { "type": "string", "minLength": 1 },
+    "role": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "socialImage": { "type": "string", "pattern": "^[a-zA-Z0-9._/-]+\\.(?:png|jpe?g|webp)$" },
+    "hero": {
+      "type": "object",
+      "required": ["title", "accent", "lead"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "accent": { "type": "string", "minLength": 1 },
+        "lead": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "contacts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "icon", "url", "external", "enabled"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "icon": { "type": "string", "enum": ["mail", "whatsapp", "facebook"] },
+          "url": { "type": "string", "pattern": "^(?:https://|mailto:).+" },
+          "external": { "type": "boolean" },
+          "enabled": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "expertise": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["label", "accessibleLabel", "lang"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "detail": { "type": "string", "minLength": 1 },
+          "accessibleLabel": { "type": "string", "minLength": 1 },
+          "accessibleDetail": { "type": "string", "minLength": 1 },
+          "lang": { "type": "string", "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "footerDescription": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false
+}

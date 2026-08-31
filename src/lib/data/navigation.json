@@ -1,0 +1,67 @@
+[
+  {
+    "id": "beranda",
+    "target": "/",
+    "desktopLabel": "Beranda",
+    "mobileLabel": "Beranda",
+    "icon": "home",
+    "desktop": true,
+    "mobile": false,
+    "order": 1
+  },
+  {
+    "id": "ai-context",
+    "target": "/#ai-context",
+    "desktopLabel": "AI Context",
+    "mobileLabel": "Konteks",
+    "icon": "context",
+    "desktop": true,
+    "mobile": true,
+    "mobileOrder": 1,
+    "order": 2
+  },
+  {
+    "id": "prompt-lab",
+    "target": "/#prompt-lab",
+    "desktopLabel": "Prompt Lab",
+    "mobileLabel": "Prompt",
+    "icon": "prompt",
+    "desktop": true,
+    "mobile": true,
+    "mobileOrder": 2,
+    "order": 3
+  },
+  {
+    "id": "model-podium",
+    "target": "/#model-podium",
+    "desktopLabel": "Model",
+    "mobileLabel": "Model",
+    "icon": "model",
+    "desktop": true,
+    "mobile": true,
+    "mobileOrder": 3,
+    "order": 4
+  },
+  {
+    "id": "favorit",
+    "target": "/#favorit",
+    "desktopLabel": "Favorit",
+    "mobileLabel": "Favorit",
+    "icon": "bookmark",
+    "desktop": true,
+    "mobile": true,
+    "mobileOrder": 4,
+    "order": 5
+  },
+  {
+    "id": "drive",
+    "target": "/drive/",
+    "desktopLabel": "Drive",
+    "mobileLabel": "Drive",
+    "icon": "drive",
+    "desktop": true,
+    "mobile": true,
+    "mobileOrder": 5,
+    "order": 6
+  }
+]

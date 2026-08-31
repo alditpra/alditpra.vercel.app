@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/prompts.schema.json",
+  "title": "Orbit Akademik Prompt Catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "featured", "category", "title", "summary", "tags", "prompt"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^prompt-[a-zA-Z0-9-]+$" },
+      "featured": { "type": "boolean" },
+      "category": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "summary": { "type": "string", "minLength": 1 },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "prompt": { "type": "string", "minLength": 1 }
+    },
+    "additionalProperties": false
+  }
+}
